@@ -1,0 +1,71 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skillbox - Онлайн-образование</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Skill<span>box</span></div>
+        <nav>
+            <a href="#">Курсы</a>
+            <a href="#">Профессии</a>
+            <a href="#">Компаниям</a>
+            <a href="#">Блог</a>
+        </nav>
+        <a href="#" class="header-btn">Войти</a>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Освойте новую профессию онлайн</h1>
+            <p>Практические курсы от экспертов индустрии. Начните учиться сегодня и получите диплом.</p>
+            <a href="#" class="btn-main">Выбрать курс</a>
+        </div>
+        <div class="hero-image"></div>
+    </section>
+
+    <section class="courses">
+        <h2>Популярные направления</h2>
+        <div class="cards-grid">
+
+            <div class="card">
+                <div class="card-img" style="background: url('https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=500&q=80') center/cover;"></div>
+                <div class="card-content">
+                    <h3>Веб-разработчик</h3>
+                    <p>HTML, CSS, JavaScript и фреймворки. С нуля до трудоустройства.</p>
+                    <div class="price">от 45 000 ₽</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img" style="background: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=500&q=80') center/cover;"></div>
+                <div class="card-content">
+                    <h3>Python-разработчик</h3>
+                    <p>Бэкенд на Django, базы данных и алгоритмы.</p>
+                    <div class="price">от 50 000 ₽</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img" style="background: url('https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=500&q=80') center/cover;"></div>
+                <div class="card-content">
+                    <h3>UI/UX Дизайнер</h3>
+                    <p>Figma, прототипирование и создание удобных интерфейсов.</p>
+                    <div class="price">от 40 000 ₽</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 Skillbox Clone. Учебный проект.
+    </footer>
+
+</body>
+</html>
